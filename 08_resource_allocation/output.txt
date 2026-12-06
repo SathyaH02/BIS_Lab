@@ -1,0 +1,20 @@
+Name: Panchangam Sathya Hamsini | USN: 1BF24CS208
+Initial Population:
+[1, 1, 0] Fitness: 1.0
+[1, 0, 1] Fitness: 1.0
+[0, 0, 1] Fitness: 1.0
+[1, 0, 1] Fitness: 1.0
+
+Generation 1:
+[0, 1, 0] Fitness: 1.0
+[1, 1, 1] Fitness: 0.25
+[1, 1, 1] Fitness: 0.25
+[0, 1, 0] Fitness: 1.0
+
+Generation 2:
+[0, 0, 0] Fitness: 1.0
+[0, 0, 0] Fitness: 1.0
+[0, 0, 0] Fitness: 1.0
+[0, 0, 0] Fitness: 1.0
+
+Best Allocation: [0, 0, 0] Fitness: 1.0

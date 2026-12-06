@@ -1,0 +1,18 @@
+Name: Panchangam Sathya Hamsini | USN: 1BF24CS208
+Rows columns: 3 3 
+Row 1 (3 binary digits): 000
+Row 2 (3 binary digits): 111
+Row 3 (3 binary digits): 000
+Generations: 2
+Generation 0
+000
+111
+000
+Generation 1
+010
+010
+010
+Generation 2
+000
+111
+000

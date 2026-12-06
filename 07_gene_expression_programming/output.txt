@@ -1,0 +1,8 @@
+Name: Panchangam Sathya Hamsini | USN: 1BF24CS208
+Number of training examples: 3
+Example 1 (x target): 0 1
+Example 2 (x target): 1 2
+Example 3 (x target): 2 3
+Best gene: + x - + 2 * 2 1 1 x 1 1 2
+Expression: (x + (((1 * 1) + 2) - 2))
+Mean squared error: 0.0

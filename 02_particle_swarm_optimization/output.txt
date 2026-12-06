@@ -1,0 +1,3 @@
+Name: Panchangam Sathya Hamsini | USN: 1BF24CS208
+Best position: [2.9999999998983857, -1.9999999997222035]
+Minimum found: 8.749632941228503e-20

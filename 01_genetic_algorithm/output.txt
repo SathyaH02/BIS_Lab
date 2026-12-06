@@ -1,0 +1,7 @@
+Name: Panchangam Sathya Hamsini | USN: 1BF24CS208
+Project costs: 2 3 4 
+Project profits: 4 5 7 
+Budget: 5
+Selected projects: [1, 2]
+Total cost: 5
+Total profit: 9

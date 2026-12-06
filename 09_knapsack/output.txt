@@ -1,0 +1,20 @@
+Name: Panchangam Sathya Hamsini | USN: 1BF24CS208
+Initial Population: [['I2', 'I3', 'I1'], ['I2', 'I1', 'I3'], ['I2', 'I1', 'I3'], ['I2', 'I3', 'I1']]
+['I2', 'I3', 'I1'] Fitness: 30
+['I2', 'I1', 'I3'] Fitness: 30
+['I2', 'I1', 'I3'] Fitness: 30
+['I2', 'I3', 'I1'] Fitness: 30
+
+Generation 1:
+['I1'] Fitness: 30
+['I2', 'I3', 'I1'] Fitness: 30
+['I3'] Fitness: 16
+['I2', 'I1'] Fitness: 44
+
+Generation 2:
+['I2', 'I1'] Fitness: 44
+[] Fitness: 0
+['I2', 'I3', 'I1'] Fitness: 30
+['I2', 'I3', 'I1'] Fitness: 30
+
+Best Allocation (Expression): ['I2', 'I1'] Fitness: 44

@@ -1,0 +1,7 @@
+Name: Panchangam Sathya Hamsini | USN: 1BF24CS208
+Number of cities: 3
+City 1 (x y): 0 0 
+City 2 (x y): 1 0 
+City 3 (x y): 0 1 
+Best tour: 1 -> 2 -> 3 -> 1
+Tour cost: 3.414213562373095
